@@ -2,6 +2,7 @@
 # ViDD Advanced Downloader Installer Script
 # ========================================
 # Relaunch in interactive PowerShell if run via pipe
+Write-Host "STarted installing .....!"
 if ($Host.Name -ne 'ConsoleHost') {
     Start-Process powershell -ArgumentList "-NoExit", "-ExecutionPolicy Bypass", "-File `"$PSCommandPath`"" -Verb RunAs
     exit
